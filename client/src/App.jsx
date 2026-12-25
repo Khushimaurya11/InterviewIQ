@@ -1,0 +1,46 @@
+import { useEffect } from "react";
+import { Routes, Route } from "react-router-dom";
+import axios from "axios";
+import { useDispatch } from "react-redux";
+import { setUserData } from "./redux/userSlice.js";
+import Home from "./pages/Home.jsx";
+import Auth from "./pages/Auth.jsx";
+import InterviewPage from "./pages/InterviewPage.jsx";
+import InterviewHistory from "./pages/InterviewHistory.jsx";
+import InterviewReport from "./pages/InterviewReport.jsx";
+import Pricing from "./pages/Pricing.jsx";
+
+const serverUrl =
+  import.meta.env.VITE_SERVER_URL || "http://localhost:5000";
+
+function App() {
+  const dispatch = useDispatch();
+
+  useEffect(() => {
+    const getUser = async () => {
+      try {
+        const result = await axios.get(`${serverUrl}/api/user/current-user`, {
+          withCredentials: true,
+        });
+        dispatch(setUserData(result.data.user));
+      } catch {
+        dispatch(setUserData(null));
+      }
+    };
+
+    getUser();
+  }, [dispatch]);
+
+  return (
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/auth" element={<Auth />} />
+      <Route path="/interview" element={<InterviewPage />} />
+      <Route path="/history" element={<InterviewHistory />} />
+      <Route path="/report/:id" element={<InterviewReport />} />
+      <Route path="/pricing" element={<Pricing />} />
+    </Routes>
+  );
+}
+
+export default App;
