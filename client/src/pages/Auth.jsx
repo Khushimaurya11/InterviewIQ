@@ -10,8 +10,8 @@ import { setUserData } from "../redux/userSlice.js";
 
 import { signInWithPopup } from "firebase/auth";
 import { auth, provider } from "../utils/firebase";
+import { serverUrl } from "../utils/serverUrl";
 
-const serverUrl = import.meta.env.VITE_SERVER_URL || "http://localhost:5000";
 
 function Auth({ isModel = false, onClose }) {
   const navigate = useNavigate();
