@@ -17,7 +17,7 @@ const PORT = process.env.PORT || 5000;
 // Allow requests from the React frontend and permit cookies/credentials
 app.use(
   cors({
-    origin: process.env.CLIENT_URL || "http://localhost:5173",
+    origin: process.env.CLIENT_URL || "https://interviewiq-client-qo6e.onrender.com",
     credentials: true,
   })
 );
