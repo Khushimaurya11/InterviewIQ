@@ -46,6 +46,8 @@ function Auth({ isModel = false, onClose }) {
       console.error("Google auth failed:", err);
       setError(
         err.response?.data?.message ||
+          err.code ||
+          err.message ||
           "Google sign-in failed. Please try again."
       );
     } finally {
