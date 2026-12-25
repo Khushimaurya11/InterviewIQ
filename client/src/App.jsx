@@ -11,7 +11,7 @@ import InterviewReport from "./pages/InterviewReport.jsx";
 import Pricing from "./pages/Pricing.jsx";
 
 const serverUrl =
-  import.meta.env.VITE_SERVER_URL || "http://localhost:5000";
+  import.meta.env.VITE_SERVER_URL || "https://interviewiq-wjd3.onrender.com";
 
 function App() {
   const dispatch = useDispatch();
