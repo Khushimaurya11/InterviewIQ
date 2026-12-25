@@ -3,9 +3,7 @@ import { useNavigate } from "react-router-dom";
 import axios from "axios";
 import { motion } from "motion/react";
 import { FaArrowLeft } from "react-icons/fa";
-
-const serverUrl =
-  import.meta.env.VITE_SERVER_URL || "http://localhost:5000";
+import { serverUrl } from "../utils/serverUrl.js";
 
 function InterviewHistory() {
   const [interviews, setInterviews] = useState([]);

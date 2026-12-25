@@ -9,9 +9,7 @@ import InterviewPage from "./pages/InterviewPage.jsx";
 import InterviewHistory from "./pages/InterviewHistory.jsx";
 import InterviewReport from "./pages/InterviewReport.jsx";
 import Pricing from "./pages/Pricing.jsx";
-
-const serverUrl =
-  import.meta.env.VITE_SERVER_URL || "http://localhost:5000";
+import { serverUrl } from "./utils/serverUrl.js";
 
 function App() {
   const dispatch = useDispatch();

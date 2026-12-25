@@ -2,9 +2,7 @@ import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import axios from "axios";
 import Step3Report from "../components/Step3Report.jsx";
-
-const serverUrl =
-  import.meta.env.VITE_SERVER_URL || "http://localhost:5000";
+import { serverUrl } from "../utils/serverUrl.js";
 
 function InterviewReport() {
   const { id } = useParams();

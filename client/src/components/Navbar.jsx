@@ -8,9 +8,7 @@ import { useNavigate } from "react-router-dom";
 import axios from "axios";
 import { setUserData } from "../redux/userSlice.js";
 import AuthModel from "./AuthModel.jsx";
-
-const serverUrl =
-  import.meta.env.VITE_SERVER_URL || "http://localhost:5000";
+import { serverUrl } from "../utils/serverUrl.js";
 
 function Navbar() {
   const { userData } = useSelector((state) => state.user);

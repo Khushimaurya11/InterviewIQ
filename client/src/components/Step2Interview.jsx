@@ -4,9 +4,7 @@ import { FaMicrophone, FaMicrophoneSlash } from "react-icons/fa";
 import { BsArrowRight } from "react-icons/bs";
 import Timer from "./Timer.jsx";
 import femaleVideo from "../assets/female-ai.mp4";
-
-const serverUrl =
-  import.meta.env.VITE_SERVER_URL || "http://localhost:5000";
+import { serverUrl } from "../utils/serverUrl.js";
 
 const FEMALE_VOICE_REGEX =
   /female|zira|heera|hazel|aria|jenny|ava|emma|sonia|libby|neerja|swara|samantha|victoria|karen|tessa|veena|google us english|google uk english female/i;

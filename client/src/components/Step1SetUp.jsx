@@ -10,9 +10,7 @@ import {
   FaMicrophoneAlt,
   FaChartLine,
 } from "react-icons/fa";
-
-const serverUrl =
-  import.meta.env.VITE_SERVER_URL || "http://localhost:5000";
+import { serverUrl } from "../utils/serverUrl.js";
 
 function Step1SetUp({ onStart }) {
   const { userData } = useSelector((state) => state.user);

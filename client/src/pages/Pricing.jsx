@@ -7,9 +7,7 @@ import { FaArrowLeft, FaCheckCircle } from "react-icons/fa";
 import { BsCoin } from "react-icons/bs";
 import { setUserData } from "../redux/userSlice.js";
 import AuthModel from "../components/AuthModel.jsx";
-
-const serverUrl =
-  import.meta.env.VITE_SERVER_URL || "http://localhost:5000";
+import { serverUrl } from "../utils/serverUrl.js";
 
 const plans = [
   {

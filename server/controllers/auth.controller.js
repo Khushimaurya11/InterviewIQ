@@ -1,7 +1,10 @@
 import User from "../models/user.model.js";
 import genToken from "../config/token.js";
 
-const isProduction = process.env.NODE_ENV === "production";
+const isProduction =
+  process.env.NODE_ENV === "production" ||
+  process.env.RENDER === "true" ||
+  (process.env.CLIENT_URL || "").startsWith("https://");
 
 const cookieOptions = {
   httpOnly: true,
